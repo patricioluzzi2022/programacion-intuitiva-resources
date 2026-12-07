@@ -1,0 +1,35 @@
+.pi-loader {
+    position: fixed;
+    inset: 0;
+
+    height: 68px;
+    width: 48px;
+
+    background-color: aliceblue;
+    backdrop-filter: blur(3px);
+
+    color: rgb(0, 255, 164);
+    border: 1px solid orange;
+
+    left: 50%;
+    top: 34%;
+
+    border-radius: 17px;
+
+    z-index: 43;
+    text-align: center;
+    padding: 1%;
+    
+    display: none;
+    
+    font-size: 17px;
+}
+
+.pi-loader-show {
+    display: flex !important;
+}
+
+.pi-loader-focus {
+    pointer-events: none !important;
+    user-select: none !important;
+}

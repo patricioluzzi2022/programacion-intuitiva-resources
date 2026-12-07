@@ -1,0 +1,12 @@
+:root {
+    --wizard-modal-bg-color: rgba(247, 247, 247, 1);
+    --wizard-modal-close-color: rgb(218, 146, 85);
+    --wizard-modal-content-color: rgb(220, 220, 220);
+    --wizard-modal-type-information: rgb(70, 175, 190);
+    --wizard-modal-type-interrogation: rgb(184, 180, 115);
+    --wizard-modal-type-relevant: rgb(218, 146, 85);
+    --wizard-modal-save-color: rgb(208, 208, 208);
+    --wizard-modal-content-preview-color: rgb(220, 220, 220);
+    --wizard-modal-ctrl-vcolor: rgb(100, 150, 250);
+    
+}

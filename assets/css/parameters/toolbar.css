@@ -1,0 +1,31 @@
+:root {
+    --wizard-superpower-command-bcolor: rgb(228, 151, 74);
+    --wizard-superpower-command-bg-color: rgb(50, 50, 50);
+    --wizard-superpower-command-text-color: rgb(200, 200, 200);
+
+    --wizard-type-shadow: rgba(163, 206, 247, 0.692);
+
+    --wizard_media_desktop_r32-shadow: rgba(163, 206, 247, 0.692);
+    --wizard_media_desktop_r53-shadow: rgba(163, 206, 247, 0.692);
+    --wizard_media_desktop_r54-shadow: rgba(163, 206, 247, 0.692);
+    --wizard_media_desktop_r43-shadow: rgba(163, 206, 247, 0.692);
+    --wizard_media_desktop_r1610-shadow: rgba(163, 206, 247, 0.692);
+    --wizard_media_desktop_r169-shadow: rgba(163, 206, 247, 0.692);
+    --wizard_media_desktop_uw-shadow: rgba(163, 206, 247, 0.692);
+    --wizard_media_desktop_suw-shadow: rgba(163, 206, 247, 0.692);
+    --non_desktop_landscape-r1-shadow: rgba(163, 206, 247, 0.692);
+    --non_desktop_landscape-r2-shadow: rgba(163, 206, 247, 0.692);
+    --non_desktop_landscape-r3-shadow: rgba(163, 206, 247, 0.692);
+    --non_desktop_landscape-r4-shadow: rgba(163, 206, 247, 0.692);
+    --non_desktop_landscape-r5-shadow: rgba(163, 206, 247, 0.692);
+    --non_desktop_portrait-r1-shadow: rgba(163, 206, 247, 0.692);
+    --non_desktop_portrait-r2-shadow: rgba(163, 206, 247, 0.692);
+    --non_desktop_portrait-r3-shadow: rgba(163, 206, 247, 0.692);
+    --non_desktop_portrait-r4-shadow: rgba(163, 206, 247, 0.692);
+
+    --wizard-superpower-options-bcolor: #ccc;
+    --wizard-superpower-options-bg-color: rgb(250, 250, 250);
+    --wizard-superpower-option-bg-color: rgb(240, 240, 240);
+
+
+}

@@ -1,0 +1,97 @@
+:root {
+    --wizard-bg-color: rgb(250, 250, 250);
+    --wizard-font-color: rgb(33, 33, 33);
+    
+    --wizard-container-bcolor: rgb(198, 217, 255);
+    --wizard-container-font-color: rgb(64, 64, 64);
+    --wizard-container-box-shadow-color: rgba(172, 172, 172, 0.42);
+    --wizard-container-header-bg-color: rgb(209, 241, 181);
+    --wizard-container-header-font-color: rgb(250,250,250);
+    
+    --wizard-form-command-bcolor: rgb(70, 70, 70);
+
+    --wizard-text-description-container-bg-color: rgb(80, 80, 80);
+    --wizard-text-description-container-bcolor: rgb(200, 200, 200);
+    --wizard-text-description-text-color: rgb(200, 200, 200);
+    
+    --wizard-navigation-board-bg-color: rgb(209, 241, 181);
+    --wizard-navigation-command-am-font-color:  rgb(250, 250, 250);
+    --wizard-navigation-command-am-bg-color:rgb(33, 34, 33);
+    --wizard-navigation-command-am-bcolor: rgb(228, 151, 74);
+    --wizard-navigation-command-bcolor: rgb(228, 151, 74);
+    --wizard-navigation-command-bg-color: rgb(33, 33, 33);
+    --wizard-navigation-command-bcolor-disabled: rgb(200, 180, 180);
+    --wizard-navigation-command-bg-color-disabled: rgb(50, 50, 50);
+
+    --wizard-textboard-bcolor: rgba(248, 162, 92, 0.8);
+    --wizard-textboard-shadow-color: rgba(248, 162, 92, 0.8);
+    
+    --wizard-leyend-animated-color: rgba(33, 33, 33, 0.8); /* qa */
+    --wizard-leyend-animated-bcolor: rgba(255, 204, 204, 0.8);
+    --wizard-leyend-animated-font-color: rgba(248, 169, 117, 0.8);
+
+    --wizard-command-bcolor: rgba(255, 204, 204, 0.8);
+    --wizard-command-color: rgb(212, 38, 127);
+    --wizard-command-shadow-color: rgba(163, 206, 247, 0.692);
+    --wizard-command-active-color: rgba(160, 204, 240, 0.692);
+
+    --wizard-form-board-animated-selected-without-img-bg-color: rgb(40, 40, 40, 0.8);
+    --wizard-form-board-animated-selected-without-img-color: rgb(248, 162, 92, 0.8);
+
+    --wizard-form-board-animated-selected-with-img-bg-color: rgb(40, 40, 40, 0.8);
+    --wizard-form-board-animated-selected-with-img-color: rgba(35, 209, 185, 0.8);
+
+    --wizard-form-board-animated-without-img-bg-color: transparent;
+    --wizard-form-board-animated-without-img-color: rgba(35, 209, 185, 0.8);
+
+    --wizard-form-board-animated-with-img-bg-color: transparent;
+    --wizard-form-board-animated-with-img-color: rgb(248, 153, 92, 1);
+
+    /* todo: refactorizar variables con un criterio para ambiente ( ~devops~ ) */
+    
+    --wizard-user-information-type-logged: rgb(33, 33, 33);
+    --wizard-message-type-information: rgb(115, 162, 192);
+    --wizard-navigation-resume-link-color: rgb(0, 255, 164);
+    --wizard-resume-point-color: rgb(0, 255, 164);
+    --wizard-resume-review-color: rgb(0, 120, 254);
+    
+    --wizard-form-command-bcolor: rgb(104, 104, 104);;
+    --wizard-form-command-icon-color: rgb(250, 250, 250);
+    --wizard-form-command-text-color: rgb(33, 33, 33);
+    --wizard-form-command-shadow-color: rgba(104, 104, 104, 0.692);
+    
+    --wizard-user-page-option-command-bg-color: rgb(33, 34, 33);
+    --wizard-user-page-option-command-bcolor: rgb(228, 151, 74);
+    --wizard-user-page-option-command-font-color: rgb(250, 250, 250);
+    --wizard-user-page-command-bcolor: rgb(228, 151, 74);
+    --wizard-user-page-email-command-color: rgb(33, 33, 33);
+
+
+    --wizard-command-box-shadow-color: rgba(163, 206, 247, 0.692);
+
+    --wizard-schedule-type-information: rgb(70, 175, 190);
+    --wizard-schedule-type-interrogation: rgb(184, 180, 115);
+    --wizard-schedule-type-relevant: rgb(218, 146, 85);
+
+    --wizard-coreal-pointe: rgb(210, 107, 107);
+
+    --wizard-schedule-command-bg-color:rgb(33, 34, 33);
+    --wizard-schedule-command-bcolor: rgb(228, 151, 74);
+    --wizard-schedule-command-text-color:  rgb(250, 250, 250);
+    --wizard-schedule-command-shadow:  rgba(163, 206, 247, 0.692);
+
+    --wizard-schedule-appointment-command-bcolor: rgb(238, 137, 69);
+
+    --wizard-schedule-appointment-shadow-color: rgba(163, 206, 247, 0.692);
+
+    
+
+    --wizard-toolbar-control-shadow: rgba(163, 206, 247, 0.692);
+    
+    
+    
+
+    --wizard-view-type-bcolor: rgba(163, 206, 247, 0.692);
+    --wizard-view-type-shadow-color: rgba(163, 206, 247, 0.692);
+
+}

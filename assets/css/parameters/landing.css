@@ -1,0 +1,39 @@
+:root {
+
+    --landing-bg-color: rgb(250, 250, 250);
+    --landing-bg-color-r52: rgb(250, 250, 250);
+    --landing-bg-color-r53: rgb(250, 250, 250);
+    --landing-bg-color-r54: rgb(250, 250, 250);
+    --landing-bg-color-r43: rgb(250, 250, 250);
+    --landing-bg-color-r32: rgb(250, 250, 250);
+    --landing-bg-color-r1610: rgb(250, 250, 250);
+    --landing-bg-color-r169: rgb(250, 250, 250);
+    --landing-bg-color-rjuw: rgb(250, 250, 250);
+    --landing-bg-color-r00: rgb(250, 250, 250);
+
+    --landing-text-color: rgb(104, 104, 104);
+
+    --landing-title-text-color: rgb(104, 104, 104);
+
+    --landing-command-bcolor: rgb(104, 104, 104);
+    --landing-command-icon-color: rgb(250, 250, 250);
+    --landing-command-text-color: rgb(104, 104, 104);
+    --landing-command-shadow-color: rgba(104, 104, 104, 0.692);
+
+    --landing-article-img-photo-bg-color: rgb(255, 255, 255);
+    --landing-article-img-photo-bcolor: rgba(196, 196, 196, 0.7);
+    --landing-article-img-photo-text-color: rgb(2, 2, 2);
+    --landing-article-img-photo-footer-text-color: rgb(2, 2, 2);
+    --landing-article-img-photo-footer-text-mobile-color: rgb(92.85, 92.85, 92.85);
+    
+    --fp-dot: rgb(92, 195, 255);
+
+    --landing-form-command-bcolor: rgb(104, 104, 104);
+    --landing-form-command-icon-color: rgb(250, 250, 250);
+    --landing-form-command-text-color: rgb(33, 33, 33);
+    --landing-form-command-shadow-color: rgba(104, 104, 104, 0.692);
+    
+
+    /* todo: refactorizar variables con un criterio para ambiente productivo ( ~devops~ ) */
+    
+}

@@ -1,0 +1,12 @@
+:root {
+    --log-bg-color: #c5c5c5;
+    --log-text-color: #c88c44;
+    --log-string-color: #329349;
+    --log-number-color: #17a2b8;
+    --log-boolean-color: #e75968;
+    --log-null-color: #6c757d;
+    --log-key-color: #5188c4;
+    --log-time-color: #02c4ff;
+
+
+}

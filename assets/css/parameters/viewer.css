@@ -1,0 +1,16 @@
+:root {
+    --wizard-bg-color: rgb(240, 240, 240);
+    --wizard-font-color: rgb(3, 4, 3);
+    
+    --viewer-article-description-bcolor0: rgb(150, 150, 150);
+    --viewer-article-description-bcolor1: rgb(0, 0, 0);
+    --viewer-article-description-text-color: rgb(240, 240, 240);
+
+    --viewer-details-bcolor0: rgb(248, 211, 250);
+    --viewer-details-bcolor1: rgb(250, 250, 250);
+    --viewer-details-text-color: rgb(33, 33, 33);
+
+    --wizard-navigation-resume-link-color: rgb(154, 253, 180);
+    
+    --gap-link-color: rgb(40, 170, 200);
+}

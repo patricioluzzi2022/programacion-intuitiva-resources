@@ -1,0 +1,28 @@
+:root {
+  /* cada espacio tendria que definir sus estilos */
+
+  --fluid-style-body-bg-color: rgb(218, 218, 218);
+  --fluid-style-title-text-color: rgb(48, 48, 48);
+  --fluid-style-introduction-text-color: rgb(48, 48, 48);
+
+  --fluid-style-page-text-color: rgb(44, 44, 44);
+  --fluid-style-image-fluid-description-color: rgb(44, 44, 44);
+
+  --fluid-style-text-color: rgb(44, 44, 44);
+
+  --fluid-style-paragraph-1-font-family: Poppins;
+  --fluid-style-paragraph-1-text-color: rgb(44, 44, 44);
+
+  --fluid-style-paragraph-2-font-family: Poppins;
+  --fluid-style-paragraph-2-text-color: rgb(44, 44, 44);
+  
+  --fluid-style-paragraph-3-font-family: Poppins;
+  --fluid-style-paragraph-3-text-color: rgb(44, 44, 44);
+  
+  --fluid-style-paragraph-4-font-family: Poppins;
+  --fluid-style-paragraph-4-text-color: rgb(44, 44, 44);
+
+  --fluid-style-viewer-command-bcolor: rgb(244, 120, 180);
+  --fluid-style-viewer-command-color: rgb(192, 192, 192);
+  
+}

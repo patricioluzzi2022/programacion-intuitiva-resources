@@ -1,0 +1,37 @@
+:root {
+    --information-bg-color: rgb(33,33,33);
+    --information-color: rgb(250, 250, 250);
+    --information-title-color: rgb(250, 172, 92);
+    --information-content-text-color: rgb(57, 188, 143);
+    --information-commands-content-bcolor: rgb(254, 182, 72);
+    --information-commands-content-icon-color: rgb(255, 192, 92);
+    --information-commands-content-color: rgb(255, 255, 255);
+    --information-commands-content-shadow-color: rgba(200, 123, 18, 0.692);
+    --information-article-img-photo-bg-color: rgb(255, 255, 255);
+    --information-article-img-photo-bcolor: rgba(196, 196, 196, 0.7);
+    --information-article-img-photo-color: rgb(2, 2, 2);
+    --information-article-img-photo-footer-color: rgb(2, 2, 2);
+    --information-article-img-photo-footer-text-mobile-color: rgb(92.85, 92.85, 92.85);
+    
+    --fp-dot: rgb(92, 195, 255);
+
+    --information-bg-color-r52: rgb(33,33,33);
+    --information-bg-color-r53: rgb(33,33,33);
+    --information-bg-color-r54: rgb(33,33,33);
+    --information-bg-color-r43: rgb(33,33,33);
+    --information-bg-color-r1610: rgb(33,33,33);
+    --information-bg-color-r169: rgb(33,33,33);
+    --information-bg-color-rjuw: rgb(33,33,33);
+    --information-bg-color-r00: rgb(33,33,33);
+
+    --information-color-relevant: rgb(250, 172, 92);
+    --information-data-color-relevant: rgb(100, 100, 100);
+
+    --information-mobile-article-img-photo-bcolor:rgb(250, 172, 92);
+    --information-mobile-text-color: rgb(52, 52, 52);
+    --information-mobile-title-text-color: rgb(250, 172, 92);
+    --information-mobile-article-img-photo-footer-text-color: rgb(2, 2, 2);
+
+    /* todo: refactorizar variables con un criterio para ambiente productivo ( ~devops~ ) */
+    
+}

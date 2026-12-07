@@ -1,0 +1,157 @@
+@import url('../parameters/icons.css');
+@import url('./wizard-styles-icons.css');
+@import url('./wizard-resources-icons.css');
+
+.piw-icon {
+    width: 100%;
+    background-color: currentColor;
+    color: var(--piw-icon-64);
+    grid-row: 2;
+    grid-column: 2;
+    pointer-events: none;
+}
+
+.wi-sz-1 {
+    width: 40%;
+    height: 100%;
+}
+
+.wi-sz-2 {
+    width: 70%;
+    height: 100%;
+}
+
+.wi-sz-3 {
+    width: 80%;
+    height: 100%;
+}
+
+.wi-backward {
+    mask: url('../../svg/icons/backward.svg') no-repeat center;
+    -webkit-mask: url('../../svg/icons/backward.svg') no-repeat center;
+}
+
+.wi-forward {
+    mask: url('../../svg/icons/forward.svg') no-repeat center;
+    -webkit-mask: url('../../svg/icons/forward.svg') no-repeat center;
+}
+
+.wi-clear {
+    mask: url('../../svg/icons/clear.svg') no-repeat center;
+    -webkit-mask: url('../../svg/icons/clear.svg') no-repeat center;
+}
+
+.wi-close {
+    mask: url('../../svg/icons/close.svg') no-repeat center;
+    -webkit-mask: url('../../svg/icons/close.svg') no-repeat center;
+}
+
+.wi-save {
+    mask: url('../../svg/icons/save.svg') no-repeat center;
+    -webkit-mask: url('../../svg/icons/save.svg') no-repeat center;
+}
+
+.wi-plus {
+    mask: url('../../svg/icons/plus.svg') no-repeat center;
+    -webkit-mask: url('../../svg/icons/plus.svg') no-repeat center;
+}
+
+.wi-subtraction {
+    mask: url('../../svg/icons/subtraction.svg') no-repeat center;
+    -webkit-mask: url('../../svg/icons/subtraction.svg') no-repeat center;
+}
+
+.wi-details {
+    mask: url('../../svg/icons/details.svg') no-repeat center;
+    -webkit-mask: url('../../svg/icons/details.svg') no-repeat center;
+}
+
+.wi-preview {
+    mask: url('../../svg/icons/preview.svg') no-repeat center;
+    -webkit-mask: url('../../svg/icons/preview.svg') no-repeat center;
+}
+
+.wi-style {
+    mask: url('../../svg/icons/style.svg') no-repeat center;
+    -webkit-mask: url('../../svg/icons/style.svg') no-repeat center;
+}
+
+.wi-club {
+    mask: url('../../svg/icons/club.svg') no-repeat center;
+    -webkit-mask: url('../../svg/icons/club.svg') no-repeat center;
+}
+
+.wi-viewer-4-6 {
+    mask: url('../../svg/icons/wi-viewer-4-6.svg') no-repeat center;
+    -webkit-mask: url('../../svg/icons/wi-viewer-4-6.svg') no-repeat center;
+}
+
+.wi-viewer-6-4 {
+    mask: url('../../svg/icons/wi-viewer-6-4.svg') no-repeat center;
+    -webkit-mask: url('../../svg/icons/wi-viewer-6-4.svg') no-repeat center;
+}
+
+.wi-viewer-5-5 {
+    mask: url('../../svg/icons/wi-viewer-5-5.svg') no-repeat center;
+    -webkit-mask: url('../../svg/icons/wi-viewer-5-5.svg') no-repeat center;
+}
+
+.wi-viewer-text {
+    mask: url('../../svg/icons/wi-viewer-text.svg') no-repeat center;
+    -webkit-mask: url('../../svg/icons/wi-viewer-text.svg') no-repeat center;
+}
+
+.wi-viewer-content {
+    mask: url('../../svg/icons/wi-vewer-content.svg') no-repeat center;
+    -webkit-mask: url('../../svg/icons/wi-vewer-content.svg') no-repeat center;
+}
+
+.wi-swipper-item {
+    mask: url('../../svg/icons/wi-swipper-item.svg') no-repeat center;
+    -webkit-mask: url('../../svg/icons/wi-swipper-item.svg') no-repeat center;
+}
+
+.wi-linkedin {
+    mask: url('../../svg/icons/linkedin.svg') no-repeat center;
+    -webkit-mask: url('../../svg/icons/linkedin.svg') no-repeat center;
+}
+
+.wi-instagram {
+    mask: url('../../svg/icons/instagram.svg') no-repeat center;
+    -webkit-mask: url('../../svg/icons/instagram.svg') no-repeat center;
+}
+
+.wi-x {
+    mask: url('../../svg/icons/x.svg') no-repeat center;
+    -webkit-mask: url('../../svg/icons/x.svg') no-repeat center;
+}
+
+.wi-threads {
+    mask: url('../../svg/icons/threads.svg') no-repeat center;
+    -webkit-mask: url('../../svg/icons/threads.svg') no-repeat center;
+}
+
+.wi-envelope {
+    mask: url('../../svg/icons/envelope.svg') no-repeat center;
+    -webkit-mask: url('../../svg/icons/envelope.svg') no-repeat center;
+}
+
+.wi-whatsapp {
+    mask: url('../../svg/icons/whatsapp.svg') no-repeat center;
+    -webkit-mask: url('../../svg/icons/whatsapp.svg') no-repeat center;
+}
+
+.wi-login {
+    mask: url('../../svg/icons/login.svg') no-repeat center;
+    -webkit-mask: url('../../svg/icons/login.svg') no-repeat center;
+}
+
+.wi-search {
+    mask: url('../../svg/icons/search.svg') no-repeat center;
+    -webkit-mask: url('../../svg/icons/search.svg') no-repeat center;
+}
+
+.wi-github {
+    mask: url('../../svg/icons/github.svg') no-repeat center;
+    -webkit-mask: url('../../svg/icons/github.svg') no-repeat center;
+}
