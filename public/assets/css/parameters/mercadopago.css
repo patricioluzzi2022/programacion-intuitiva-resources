@@ -1,0 +1,36 @@
+.mp-pay-command {
+    display:inline-flex;
+    align-items:center;
+    gap:12px;
+    background:#009ee3;
+    color:#fff;
+    text-decoration:none;
+    padding:14px 22px;
+    border-radius:10px;
+    font-family:system-ui,-apple-system,sans-serif;
+    font-weight:600;
+    box-shadow:0 6px 18px rgba(0,0,0,.15);
+    transition:.2s ease;
+}
+
+.mp-pay-command:hover{
+    background:#0087c7;
+    transform:translateY(-1px);
+}
+
+.mp-pay-command__icon{
+    font-size:20px;
+}
+
+.mp-pay-command__text{
+    display:flex;
+    flex-direction:column;
+    line-height:1.2;
+}
+
+.mp-pay-command__text small{
+    font-size:12px;
+    font-weight:400;
+    opacity:.9;
+}
+
