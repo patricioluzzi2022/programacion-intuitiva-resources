@@ -29,8 +29,10 @@
 
     --information-mobile-article-img-photo-bcolor:rgb(250, 172, 92);
     --information-mobile-text-color: rgb(52, 52, 52);
-    --information-mobile-title-text-color: rgb(250, 172, 92);
+    --information-mobile-title-text-color: rgb(33,33,33);
     --information-mobile-article-img-photo-footer-text-color: rgb(2, 2, 2);
+
+    --information-mobile-link-color: rgb(225, 172, 92);
 
     /* todo: refactorizar variables con un criterio para ambiente productivo ( ~devops~ ) */
     
