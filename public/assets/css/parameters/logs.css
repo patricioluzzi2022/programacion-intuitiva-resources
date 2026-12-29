@@ -1,7 +1,10 @@
 :root {
-    --log-bg-color: #c5c5c5;
-    --log-text-color: #c88c44;
-    --log-string-color: #329349;
+    --body-bg-color: #2c2c2c;
+    --title-color: rgb(222, 177, 133);
+    --logs-container-color: #7cd34a;
+    --log-bg-color: #48e4dc67;
+    --log-text-color: #ffffff;
+    --log-string-color: #7cd34a;
     --log-number-color: #17a2b8;
     --log-boolean-color: #e75968;
     --log-null-color: #6c757d;
