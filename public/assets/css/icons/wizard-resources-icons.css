@@ -5,7 +5,7 @@
 
 .wi_age-of-loki-iz3 {
     mask: url('../../svg/icons/resources/wi_age-of-loki-iz3.svg') no-repeat center;
-    -webkit-mask: url('../svg/resources/wi_age-of-loki-iz3.svg') no-repeat center;
+    -webkit-mask: url('../../svg/icons/resources/wi_age-of-loki-iz3.svg') no-repeat center;
 }
 
 .wi_john24d-ms1 {
